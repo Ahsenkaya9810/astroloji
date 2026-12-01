@@ -1,0 +1,19 @@
+BURÇ PUSULASI — ANDROID KİLİT EKRANI / ASTROLOJİ BİLDİRİMİ
+
+DİKKAT: Bu bir gerçek Android sistem bildirimi değil, çekim için tam ekran web canlandırmasıdır.
+Bütün dosyalar ZIP'in kök dizinindedir. GitHub/Render'a doğrudan yüklenebilir.
+Saat, tarih, hava durumu, 'şimdi' ibaresi veya zaman sayacı GÖRÜNTÜDE BULUNMAZ.
+
+TELEFONDA ÇEKİM:
+1) Chrome'da index.html adresini açın ve sayfaya bir kez dokunun. Tam ekran izni destekleniyorsa açılır.
+2) Ekran siyah kalır, hazır bekler. Oyuncu/operatör siyah ekrana dokunduğu ANDA ekran uyanır ve bildirim kayarak gelir.
+3) Tekrar çekim için bildirimin üzerine dokunup sıfırlayın; ekran karanlığa döner.
+4) İsterseniz fiziksel veya Bluetooth klavyeden Space/Enter ile bildirimi tetikleyebilirsiniz.
+5) veri.js içinde otomatikBildirimSaniye: 0 manuel demektir, sayı verilirse otomatik zamanlanır.
+
+ÇEKİM ÖNERİSİ:
+- Telefonu Rahatsız Etme moduna alın; otomatik ekran kapanmasını kapatın veya uzatın.
+- Tarayıcı Chrome'un tam ekran sınırlamaları Android modeline göre farklı olabilir. Adres çubuğu kalırsa web sayfasını ana ekrana kısayol olarak eklemeyi deneyin.
+- Bildirim sesi ve titreşimi tarayıcı/telefon izinlerine bağlıdır; garantili değildir.
+- Bu kurgusal uygulama adını değiştirmek için veri.js'deki uygulamaAdi alanını güncelleyin.
+- İnternet, harici font ve telifli marka görseli kullanılmaz. Tüm grafikler özgündür.
